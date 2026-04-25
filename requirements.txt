@@ -1,0 +1,2 @@
+streamlit
+google-genai==0.2.0
